@@ -1,0 +1,1322 @@
+[
+ {
+  "id": 0,
+  "count": 75794899,
+  "name": "",
+  "mc": "minecraft:air"
+ },
+ {
+  "id": 23,
+  "count": 64099248,
+  "name": "石のかたまり",
+  "mc": "minecraft:cobblestone"
+ },
+ {
+  "id": 1,
+  "count": 11793327,
+  "name": "土",
+  "mc": "minecraft:dirt"
+ },
+ {
+  "id": 78,
+  "count": 783162,
+  "name": "",
+  "mc": "minecraft:water"
+ },
+ {
+  "id": 3,
+  "count": 685570,
+  "name": "そうげんの草",
+  "mc": "minecraft:grass_block"
+ },
+ {
+  "id": 9,
+  "count": 329004,
+  "name": "ねんど",
+  "mc": "minecraft:clay"
+ },
+ {
+  "id": 69,
+  "count": 190056,
+  "name": "ゲンブ岩",
+  "mc": "minecraft:basalt"
+ },
+ {
+  "id": 80,
+  "count": 94636,
+  "name": "くも",
+  "mc": "minecraft:white_wool"
+ },
+ {
+  "id": 24,
+  "count": 69533,
+  "name": "しき石",
+  "mc": "minecraft:smooth_stone"
+ },
+ {
+  "id": 89,
+  "count": 63193,
+  "name": "じゃり",
+  "mc": "minecraft:gravel"
+ },
+ {
+  "id": 72,
+  "count": 54840,
+  "name": "だいり石",
+  "mc": "minecraft:calcite"
+ },
+ {
+  "id": 1109,
+  "count": 34748,
+  "name": "",
+  "mc": "minecraft:lava"
+ },
+ {
+  "id": 6,
+  "count": 18592,
+  "name": "すな",
+  "mc": "minecraft:sand"
+ },
+ {
+  "id": 360,
+  "count": 16093,
+  "name": "",
+  "mc": "minecraft:water"
+ },
+ {
+  "id": 25,
+  "count": 15709,
+  "name": "石のレンガ",
+  "mc": "minecraft:stone_bricks"
+ },
+ {
+  "id": 7,
+  "count": 15479,
+  "name": "白いすな",
+  "mc": "minecraft:sand"
+ },
+ {
+  "id": 351,
+  "count": 12156,
+  "name": "水",
+  "mc": "minecraft:water"
+ },
+ {
+  "id": 26,
+  "count": 10725,
+  "name": "レンガ",
+  "mc": "minecraft:bricks"
+ },
+ {
+  "id": 601,
+  "count": 10162,
+  "name": "みどりの木のはっぱ",
+  "mc": "minecraft:oak_leaves"
+ },
+ {
+  "id": 27,
+  "count": 8335,
+  "name": "木",
+  "mc": "minecraft:oak_log"
+ },
+ {
+  "id": 48,
+  "count": 5552,
+  "name": "",
+  "mc": "minecraft:water"
+ },
+ {
+  "id": 611,
+  "count": 4976,
+  "name": "なつの木のはっぱ",
+  "mc": "minecraft:birch_leaves"
+ },
+ {
+  "id": 361,
+  "count": 3819,
+  "name": "",
+  "mc": "minecraft:cyan_wool"
+ },
+ {
+  "id": 28,
+  "count": 3703,
+  "name": "ガラス",
+  "mc": "minecraft:glass"
+ },
+ {
+  "id": 704,
+  "count": 2557,
+  "name": "てつごうし",
+  "mc": "minecraft:iron_bars"
+ },
+ {
+  "id": 4,
+  "count": 2497,
+  "name": "南国の草",
+  "mc": "minecraft:jungle_leaves"
+ },
+ {
+  "id": 22,
+  "count": 2056,
+  "name": "せかいじゅのはっぱ",
+  "mc": "minecraft:cherry_leaves"
+ },
+ {
+  "id": 81,
+  "count": 1511,
+  "name": "みずみずしい草",
+  "mc": "minecraft:moss_block"
+ },
+ {
+  "id": 1000,
+  "count": 1418,
+  "name": "ほのお",
+  "mc": "minecraft:fire"
+ },
+ {
+  "id": 159,
+  "count": 1251,
+  "name": "はたけの土",
+  "mc": "minecraft:farmland"
+ },
+ {
+  "id": 702,
+  "count": 1229,
+  "name": "",
+  "mc": "minecraft:red_wool"
+ },
+ {
+  "id": 1068,
+  "count": 1096,
+  "name": "ビーチパラソル",
+  "mc": "minecraft:chain"
+ },
+ {
+  "id": 942,
+  "count": 709,
+  "name": "木のさく",
+  "mc": "minecraft:oak_fence"
+ },
+ {
+  "id": 10,
+  "count": 595,
+  "name": "みどりの木",
+  "mc": "minecraft:spruce_log"
+ },
+ {
+  "id": 1332,
+  "count": 588,
+  "name": "まるた",
+  "mc": "minecraft:oak_log"
+ },
+ {
+  "id": 11,
+  "count": 472,
+  "name": "なつの木",
+  "mc": "minecraft:birch_log"
+ },
+ {
+  "id": 468,
+  "count": 371,
+  "name": "赤いバラの花",
+  "mc": "minecraft:poppy"
+ },
+ {
+  "id": 8,
+  "count": 357,
+  "name": "すなのレンガ",
+  "mc": "minecraft:chiseled_sandstone"
+ },
+ {
+  "id": 86,
+  "count": 295,
+  "name": "ぼくそう",
+  "mc": "minecraft:short_grass"
+ },
+ {
+  "id": 528,
+  "count": 266,
+  "name": "",
+  "mc": "minecraft:white_concrete"
+ },
+ {
+  "id": 770,
+  "count": 244,
+  "name": "しょくだい",
+  "mc": "minecraft:candle"
+ },
+ {
+  "id": 610,
+  "count": 234,
+  "name": "だいり石（ハーフ）",
+  "mc": "minecraft:calcite"
+ },
+ {
+  "id": 973,
+  "count": 212,
+  "name": "こわれる ゆか",
+  "mc": "minecraft:cracked_stone_bricks"
+ },
+ {
+  "id": 448,
+  "count": 200,
+  "name": "アジサイの花",
+  "mc": "minecraft:blue_orchid"
+ },
+ {
+  "id": 1119,
+  "count": 197,
+  "name": "",
+  "mc": "minecraft:black_concrete"
+ },
+ {
+  "id": 538,
+  "count": 196,
+  "name": "",
+  "mc": "minecraft:purple_concrete"
+ },
+ {
+  "id": 362,
+  "count": 186,
+  "name": "",
+  "mc": "minecraft:purple_wool"
+ },
+ {
+  "id": 210,
+  "count": 180,
+  "name": "あか",
+  "mc": "minecraft:red_concrete"
+ },
+ {
+  "id": 458,
+  "count": 177,
+  "name": "ユリ",
+  "mc": "minecraft:white_tulip"
+ },
+ {
+  "id": 131,
+  "count": 177,
+  "name": "ツタ",
+  "mc": "minecraft:vine"
+ },
+ {
+  "id": 813,
+  "count": 173,
+  "name": "ほんだな",
+  "mc": "minecraft:bookshelf"
+ },
+ {
+  "id": 41,
+  "count": 166,
+  "name": "クリスタル",
+  "mc": "minecraft:amethyst_block"
+ },
+ {
+  "id": 626,
+  "count": 144,
+  "name": "白いすな（スロープ）",
+  "mc": "minecraft:sandstone_stairs"
+ },
+ {
+  "id": 627,
+  "count": 144,
+  "name": "",
+  "mc": "minecraft:light_blue_concrete"
+ },
+ {
+  "id": 889,
+  "count": 144,
+  "name": "ステンドグラス タイル",
+  "mc": "minecraft:light_blue_stained_glass"
+ },
+ {
+  "id": 5,
+  "count": 137,
+  "name": "こうやの草",
+  "mc": "minecraft:fern"
+ },
+ {
+  "id": 612,
+  "count": 135,
+  "name": "ガラス（ハーフ）",
+  "mc": "minecraft:glass_pane"
+ },
+ {
+  "id": 888,
+  "count": 132,
+  "name": "ステンドグラス モザイク",
+  "mc": "minecraft:magenta_stained_glass"
+ },
+ {
+  "id": 53,
+  "count": 131,
+  "name": "石",
+  "mc": "minecraft:stone"
+ },
+ {
+  "id": 39,
+  "count": 114,
+  "name": "ゴールド",
+  "mc": "minecraft:gold_block"
+ },
+ {
+  "id": 132,
+  "count": 107,
+  "name": "南国のツタ",
+  "mc": "minecraft:vine"
+ },
+ {
+  "id": 766,
+  "count": 101,
+  "name": "かびん",
+  "mc": "minecraft:flower_pot"
+ },
+ {
+  "id": 209,
+  "count": 100,
+  "name": "ひいろ",
+  "mc": "minecraft:red_terracotta"
+ },
+ {
+  "id": 36,
+  "count": 82,
+  "name": "しおの入った石",
+  "mc": "minecraft:stone"
+ },
+ {
+  "id": 1110,
+  "count": 80,
+  "name": "",
+  "mc": "minecraft:pink_concrete"
+ },
+ {
+  "id": 228,
+  "count": 80,
+  "name": "くりいろ",
+  "mc": "minecraft:brown_concrete"
+ },
+ {
+  "id": 191,
+  "count": 79,
+  "name": "",
+  "mc": "minecraft:black_terracotta"
+ },
+ {
+  "id": 192,
+  "count": 62,
+  "name": "",
+  "mc": "minecraft:white_concrete"
+ },
+ {
+  "id": 181,
+  "count": 60,
+  "name": "天空の石",
+  "mc": "minecraft:end_stone"
+ },
+ {
+  "id": 548,
+  "count": 56,
+  "name": "",
+  "mc": "minecraft:yellow_wool"
+ },
+ {
+  "id": 408,
+  "count": 56,
+  "name": "",
+  "mc": "minecraft:light_gray_wool"
+ },
+ {
+  "id": 558,
+  "count": 56,
+  "name": "",
+  "mc": "minecraft:red_wool"
+ },
+ {
+  "id": 594,
+  "count": 56,
+  "name": "",
+  "mc": "minecraft:magenta_wool"
+ },
+ {
+  "id": 363,
+  "count": 56,
+  "name": "",
+  "mc": "minecraft:blue_wool"
+ },
+ {
+  "id": 642,
+  "count": 53,
+  "name": "ゲンブ岩（ハーフ）",
+  "mc": "minecraft:basalt"
+ },
+ {
+  "id": 30,
+  "count": 52,
+  "name": "スチールの入った石",
+  "mc": "minecraft:iron_ore"
+ },
+ {
+  "id": 1118,
+  "count": 51,
+  "name": "のぼれるツタ",
+  "mc": "minecraft:vine"
+ },
+ {
+  "id": 73,
+  "count": 51,
+  "name": "木のはしご",
+  "mc": "minecraft:ladder"
+ },
+ {
+  "id": 50,
+  "count": 51,
+  "name": "ホワイトライトキューブ",
+  "mc": "minecraft:glowstone"
+ },
+ {
+  "id": 97,
+  "count": 49,
+  "name": "シルバー",
+  "mc": "minecraft:iron_block"
+ },
+ {
+  "id": 630,
+  "count": 45,
+  "name": "だいり石（スロープ）",
+  "mc": "minecraft:calcite"
+ },
+ {
+  "id": 631,
+  "count": 45,
+  "name": "",
+  "mc": "minecraft:gray_concrete"
+ },
+ {
+  "id": 38,
+  "count": 40,
+  "name": "スチール",
+  "mc": "minecraft:iron_block"
+ },
+ {
+  "id": 772,
+  "count": 39,
+  "name": "",
+  "mc": "minecraft:yellow_concrete"
+ },
+ {
+  "id": 947,
+  "count": 39,
+  "name": "",
+  "mc": "minecraft:light_blue_terracotta"
+ },
+ {
+  "id": 1078,
+  "count": 34,
+  "name": "",
+  "mc": "minecraft:pink_wool"
+ },
+ {
+  "id": 850,
+  "count": 34,
+  "name": "木のイス",
+  "mc": "minecraft:oak_stairs"
+ },
+ {
+  "id": 37,
+  "count": 33,
+  "name": "コール",
+  "mc": "minecraft:coal_block"
+ },
+ {
+  "id": 886,
+  "count": 32,
+  "name": "木のまど",
+  "mc": "minecraft:oak_trapdoor"
+ },
+ {
+  "id": 42,
+  "count": 32,
+  "name": "プラチナ",
+  "mc": "minecraft:iron_block"
+ },
+ {
+  "id": 946,
+  "count": 28,
+  "name": "",
+  "mc": "minecraft:magenta_terracotta"
+ },
+ {
+  "id": 765,
+  "count": 28,
+  "name": "はちうえ",
+  "mc": "minecraft:potted_fern"
+ },
+ {
+  "id": 945,
+  "count": 28,
+  "name": "",
+  "mc": "minecraft:orange_terracotta"
+ },
+ {
+  "id": 771,
+  "count": 28,
+  "name": "木のテーブル",
+  "mc": "minecraft:oak_planks"
+ },
+ {
+  "id": 948,
+  "count": 28,
+  "name": "",
+  "mc": "minecraft:yellow_terracotta"
+ },
+ {
+  "id": 13,
+  "count": 27,
+  "name": "南国の木",
+  "mc": "minecraft:jungle_log"
+ },
+ {
+  "id": 1101,
+  "count": 26,
+  "name": "",
+  "mc": "minecraft:green_terracotta"
+ },
+ {
+  "id": 29,
+  "count": 26,
+  "name": "コールの入った石",
+  "mc": "minecraft:coal_ore"
+ },
+ {
+  "id": 614,
+  "count": 23,
+  "name": "",
+  "mc": "minecraft:pink_terracotta"
+ },
+ {
+  "id": 364,
+  "count": 20,
+  "name": "",
+  "mc": "minecraft:brown_wool"
+ },
+ {
+  "id": 518,
+  "count": 20,
+  "name": "チューリップ",
+  "mc": "minecraft:pink_tulip"
+ },
+ {
+  "id": 707,
+  "count": 20,
+  "name": "ごうかなさく",
+  "mc": "minecraft:dark_oak_fence"
+ },
+ {
+  "id": 913,
+  "count": 19,
+  "name": "バレル",
+  "mc": "minecraft:barrel"
+ },
+ {
+  "id": 890,
+  "count": 18,
+  "name": "ステンドグラス サークル",
+  "mc": "minecraft:purple_stained_glass"
+ },
+ {
+  "id": 712,
+  "count": 15,
+  "name": "木のベッド シングル",
+  "mc": "minecraft:white_bed"
+ },
+ {
+  "id": 713,
+  "count": 15,
+  "name": "",
+  "mc": "minecraft:cyan_terracotta"
+ },
+ {
+  "id": 154,
+  "count": 15,
+  "name": "スチールのはしご",
+  "mc": "minecraft:ladder"
+ },
+ {
+  "id": 2,
+  "count": 12,
+  "name": "こうやの土",
+  "mc": "minecraft:coarse_dirt"
+ },
+ {
+  "id": 830,
+  "count": 12,
+  "name": "",
+  "mc": "minecraft:red_concrete"
+ },
+ {
+  "id": 827,
+  "count": 12,
+  "name": "",
+  "mc": "minecraft:blue_concrete"
+ },
+ {
+  "id": 1333,
+  "count": 12,
+  "name": "",
+  "mc": "minecraft:lime_terracotta"
+ },
+ {
+  "id": 829,
+  "count": 12,
+  "name": "",
+  "mc": "minecraft:green_concrete"
+ },
+ {
+  "id": 826,
+  "count": 12,
+  "name": "木のタンス",
+  "mc": "minecraft:oak_planks"
+ },
+ {
+  "id": 831,
+  "count": 12,
+  "name": "",
+  "mc": "minecraft:black_concrete"
+ },
+ {
+  "id": 828,
+  "count": 12,
+  "name": "",
+  "mc": "minecraft:brown_concrete"
+ },
+ {
+  "id": 613,
+  "count": 11,
+  "name": "土（スロープ）",
+  "mc": "minecraft:dirt"
+ },
+ {
+  "id": 1363,
+  "count": 9,
+  "name": "チョウチョ",
+  "mc": "minecraft:allay_spawn_egg"
+ },
+ {
+  "id": 1056,
+  "count": 9,
+  "name": "",
+  "mc": "minecraft:white_concrete"
+ },
+ {
+  "id": 701,
+  "count": 8,
+  "name": "たからばこ",
+  "mc": "minecraft:chest"
+ },
+ {
+  "id": 12,
+  "count": 8,
+  "name": "ヤシの木",
+  "mc": "minecraft:jungle_log"
+ },
+ {
+  "id": 859,
+  "count": 6,
+  "name": "木のベンチ",
+  "mc": "minecraft:oak_stairs"
+ },
+ {
+  "id": 96,
+  "count": 6,
+  "name": "サルファー",
+  "mc": "minecraft:yellow_wool"
+ },
+ {
+  "id": 861,
+  "count": 6,
+  "name": "",
+  "mc": "minecraft:green_terracotta"
+ },
+ {
+  "id": 860,
+  "count": 6,
+  "name": "",
+  "mc": "minecraft:brown_terracotta"
+ },
+ {
+  "id": 1080,
+  "count": 6,
+  "name": "",
+  "mc": "minecraft:light_gray_wool"
+ },
+ {
+  "id": 1079,
+  "count": 6,
+  "name": "",
+  "mc": "minecraft:gray_wool"
+ },
+ {
+  "id": 365,
+  "count": 6,
+  "name": "",
+  "mc": "minecraft:green_wool"
+ },
+ {
+  "id": 1081,
+  "count": 6,
+  "name": "",
+  "mc": "minecraft:cyan_wool"
+ },
+ {
+  "id": 716,
+  "count": 5,
+  "name": "",
+  "mc": "minecraft:brown_terracotta"
+ },
+ {
+  "id": 715,
+  "count": 5,
+  "name": "",
+  "mc": "minecraft:blue_terracotta"
+ },
+ {
+  "id": 714,
+  "count": 5,
+  "name": "木のベッド ダブル",
+  "mc": "minecraft:red_bed"
+ },
+ {
+  "id": 717,
+  "count": 5,
+  "name": "",
+  "mc": "minecraft:green_terracotta"
+ },
+ {
+  "id": 602,
+  "count": 4,
+  "name": "南国の草（ハーフ）",
+  "mc": "minecraft:jungle_leaves"
+ },
+ {
+  "id": 85,
+  "count": 4,
+  "name": "スミ",
+  "mc": "minecraft:black_terracotta"
+ },
+ {
+  "id": 366,
+  "count": 4,
+  "name": "",
+  "mc": "minecraft:red_wool"
+ },
+ {
+  "id": 723,
+  "count": 3,
+  "name": "",
+  "mc": "minecraft:light_blue_concrete"
+ },
+ {
+  "id": 722,
+  "count": 3,
+  "name": "",
+  "mc": "minecraft:magenta_concrete"
+ },
+ {
+  "id": 718,
+  "count": 3,
+  "name": "木のベッド キング",
+  "mc": "minecraft:red_bed"
+ },
+ {
+  "id": 725,
+  "count": 3,
+  "name": "",
+  "mc": "minecraft:lime_concrete"
+ },
+ {
+  "id": 726,
+  "count": 3,
+  "name": "",
+  "mc": "minecraft:pink_concrete"
+ },
+ {
+  "id": 719,
+  "count": 3,
+  "name": "",
+  "mc": "minecraft:black_terracotta"
+ },
+ {
+  "id": 721,
+  "count": 3,
+  "name": "",
+  "mc": "minecraft:orange_concrete"
+ },
+ {
+  "id": 724,
+  "count": 3,
+  "name": "",
+  "mc": "minecraft:yellow_concrete"
+ },
+ {
+  "id": 727,
+  "count": 3,
+  "name": "",
+  "mc": "minecraft:gray_concrete"
+ },
+ {
+  "id": 818,
+  "count": 3,
+  "name": "",
+  "mc": "minecraft:magenta_concrete"
+ },
+ {
+  "id": 857,
+  "count": 3,
+  "name": "ゴージャスなイス",
+  "mc": "minecraft:crimson_stairs"
+ },
+ {
+  "id": 816,
+  "count": 3,
+  "name": "",
+  "mc": "minecraft:white_concrete"
+ },
+ {
+  "id": 817,
+  "count": 3,
+  "name": "",
+  "mc": "minecraft:orange_concrete"
+ },
+ {
+  "id": 815,
+  "count": 3,
+  "name": "",
+  "mc": "minecraft:black_terracotta"
+ },
+ {
+  "id": 1102,
+  "count": 3,
+  "name": "",
+  "mc": "minecraft:red_terracotta"
+ },
+ {
+  "id": 814,
+  "count": 3,
+  "name": "しょっきだな",
+  "mc": "minecraft:chest"
+ },
+ {
+  "id": 819,
+  "count": 3,
+  "name": "",
+  "mc": "minecraft:light_blue_concrete"
+ },
+ {
+  "id": 1094,
+  "count": 3,
+  "name": "",
+  "mc": "minecraft:pink_terracotta"
+ },
+ {
+  "id": 353,
+  "count": 3,
+  "name": "",
+  "mc": "minecraft:orange_wool"
+ },
+ {
+  "id": 14,
+  "count": 3,
+  "name": "こうやの木",
+  "mc": "minecraft:acacia_log"
+ },
+ {
+  "id": 603,
+  "count": 3,
+  "name": "こうやの草（ハーフ）",
+  "mc": "minecraft:fern"
+ },
+ {
+  "id": 367,
+  "count": 2,
+  "name": "",
+  "mc": "minecraft:black_wool"
+ },
+ {
+  "id": 809,
+  "count": 2,
+  "name": "",
+  "mc": "minecraft:cyan_terracotta"
+ },
+ {
+  "id": 1137,
+  "count": 2,
+  "name": "",
+  "mc": "minecraft:orange_terracotta"
+ },
+ {
+  "id": 1136,
+  "count": 2,
+  "name": "",
+  "mc": "minecraft:white_terracotta"
+ },
+ {
+  "id": 1135,
+  "count": 2,
+  "name": "",
+  "mc": "minecraft:black_wool"
+ },
+ {
+  "id": 848,
+  "count": 2,
+  "name": "",
+  "mc": "minecraft:white_terracotta"
+ },
+ {
+  "id": 846,
+  "count": 2,
+  "name": "",
+  "mc": "minecraft:red_wool"
+ },
+ {
+  "id": 881,
+  "count": 2,
+  "name": "",
+  "mc": "minecraft:orange_wool"
+ },
+ {
+  "id": 923,
+  "count": 2,
+  "name": "",
+  "mc": "minecraft:blue_concrete"
+ },
+ {
+  "id": 922,
+  "count": 2,
+  "name": "キッチン",
+  "mc": "minecraft:smoker"
+ },
+ {
+  "id": 882,
+  "count": 2,
+  "name": "",
+  "mc": "minecraft:magenta_wool"
+ },
+ {
+  "id": 880,
+  "count": 2,
+  "name": "ゴージャスなベンチ",
+  "mc": "minecraft:crimson_stairs"
+ },
+ {
+  "id": 844,
+  "count": 2,
+  "name": "ゴージャスなタンス",
+  "mc": "minecraft:dark_oak_planks"
+ },
+ {
+  "id": 845,
+  "count": 2,
+  "name": "",
+  "mc": "minecraft:green_wool"
+ },
+ {
+  "id": 808,
+  "count": 2,
+  "name": "",
+  "mc": "minecraft:light_gray_terracotta"
+ },
+ {
+  "id": 849,
+  "count": 2,
+  "name": "",
+  "mc": "minecraft:orange_terracotta"
+ },
+ {
+  "id": 847,
+  "count": 2,
+  "name": "",
+  "mc": "minecraft:black_wool"
+ },
+ {
+  "id": 810,
+  "count": 2,
+  "name": "",
+  "mc": "minecraft:purple_terracotta"
+ },
+ {
+  "id": 806,
+  "count": 2,
+  "name": "",
+  "mc": "minecraft:pink_terracotta"
+ },
+ {
+  "id": 807,
+  "count": 2,
+  "name": "",
+  "mc": "minecraft:gray_terracotta"
+ },
+ {
+  "id": 805,
+  "count": 2,
+  "name": "ゴージャスなテーブル",
+  "mc": "minecraft:crimson_planks"
+ },
+ {
+  "id": 1089,
+  "count": 1,
+  "name": "",
+  "mc": "minecraft:orange_terracotta"
+ },
+ {
+  "id": 1235,
+  "count": 1,
+  "name": "",
+  "mc": "minecraft:light_blue_terracotta"
+ },
+ {
+  "id": 1234,
+  "count": 1,
+  "name": "",
+  "mc": "minecraft:magenta_terracotta"
+ },
+ {
+  "id": 941,
+  "count": 1,
+  "name": "",
+  "mc": "minecraft:green_wool"
+ },
+ {
+  "id": 958,
+  "count": 1,
+  "name": "",
+  "mc": "minecraft:red_terracotta"
+ },
+ {
+  "id": 929,
+  "count": 1,
+  "name": "",
+  "mc": "minecraft:orange_wool"
+ },
+ {
+  "id": 930,
+  "count": 1,
+  "name": "",
+  "mc": "minecraft:magenta_wool"
+ },
+ {
+  "id": 932,
+  "count": 1,
+  "name": "",
+  "mc": "minecraft:yellow_wool"
+ },
+ {
+  "id": 940,
+  "count": 1,
+  "name": "さいほう台",
+  "mc": "minecraft:loom"
+ },
+ {
+  "id": 939,
+  "count": 1,
+  "name": "さぎょう台",
+  "mc": "minecraft:crafting_table"
+ },
+ {
+  "id": 933,
+  "count": 1,
+  "name": "スチールのかなどこ",
+  "mc": "minecraft:anvil"
+ },
+ {
+  "id": 928,
+  "count": 1,
+  "name": "",
+  "mc": "minecraft:white_wool"
+ },
+ {
+  "id": 931,
+  "count": 1,
+  "name": "",
+  "mc": "minecraft:light_blue_wool"
+ },
+ {
+  "id": 943,
+  "count": 1,
+  "name": "木のチェスト",
+  "mc": "minecraft:chest"
+ },
+ {
+  "id": 915,
+  "count": 1,
+  "name": "かまど",
+  "mc": "minecraft:furnace"
+ },
+ {
+  "id": 779,
+  "count": 1,
+  "name": "",
+  "mc": "minecraft:blue_concrete"
+ },
+ {
+  "id": 778,
+  "count": 1,
+  "name": "",
+  "mc": "minecraft:purple_concrete"
+ },
+ {
+  "id": 777,
+  "count": 1,
+  "name": "",
+  "mc": "minecraft:cyan_concrete"
+ },
+ {
+  "id": 776,
+  "count": 1,
+  "name": "",
+  "mc": "minecraft:light_gray_concrete"
+ },
+ {
+  "id": 775,
+  "count": 1,
+  "name": "フラワーのテーブル",
+  "mc": "minecraft:oak_planks"
+ },
+ {
+  "id": 821,
+  "count": 1,
+  "name": "",
+  "mc": "minecraft:lime_concrete"
+ },
+ {
+  "id": 823,
+  "count": 1,
+  "name": "",
+  "mc": "minecraft:gray_concrete"
+ },
+ {
+  "id": 822,
+  "count": 1,
+  "name": "",
+  "mc": "minecraft:pink_concrete"
+ },
+ {
+  "id": 820,
+  "count": 1,
+  "name": "かざりだな",
+  "mc": "minecraft:bookshelf"
+ },
+ {
+  "id": 824,
+  "count": 1,
+  "name": "",
+  "mc": "minecraft:light_gray_concrete"
+ },
+ {
+  "id": 825,
+  "count": 1,
+  "name": "",
+  "mc": "minecraft:cyan_concrete"
+ },
+ {
+  "id": 852,
+  "count": 1,
+  "name": "フラワーのイス",
+  "mc": "minecraft:oak_stairs"
+ },
+ {
+  "id": 927,
+  "count": 1,
+  "name": "グランドキッチン",
+  "mc": "minecraft:blast_furnace"
+ },
+ {
+  "id": 754,
+  "count": 1,
+  "name": "",
+  "mc": "minecraft:magenta_terracotta"
+ },
+ {
+  "id": 698,
+  "count": 1,
+  "name": "スチールのチェスト",
+  "mc": "minecraft:ender_chest"
+ },
+ {
+  "id": 746,
+  "count": 1,
+  "name": "ゴージャスベッド",
+  "mc": "minecraft:magenta_bed"
+ },
+ {
+  "id": 669,
+  "count": 1,
+  "name": "",
+  "mc": "minecraft:green_terracotta"
+ },
+ {
+  "id": 668,
+  "count": 1,
+  "name": "",
+  "mc": "minecraft:brown_terracotta"
+ },
+ {
+  "id": 667,
+  "count": 1,
+  "name": "",
+  "mc": "minecraft:blue_terracotta"
+ },
+ {
+  "id": 666,
+  "count": 1,
+  "name": "スチールの大とびら",
+  "mc": "minecraft:iron_door"
+ },
+ {
+  "id": 747,
+  "count": 1,
+  "name": "",
+  "mc": "minecraft:blue_wool"
+ },
+ {
+  "id": 751,
+  "count": 1,
+  "name": "",
+  "mc": "minecraft:black_wool"
+ },
+ {
+  "id": 750,
+  "count": 1,
+  "name": "",
+  "mc": "minecraft:red_wool"
+ },
+ {
+  "id": 753,
+  "count": 1,
+  "name": "",
+  "mc": "minecraft:orange_terracotta"
+ },
+ {
+  "id": 780,
+  "count": 1,
+  "name": "",
+  "mc": "minecraft:brown_concrete"
+ },
+ {
+  "id": 752,
+  "count": 1,
+  "name": "",
+  "mc": "minecraft:white_terracotta"
+ },
+ {
+  "id": 748,
+  "count": 1,
+  "name": "",
+  "mc": "minecraft:brown_wool"
+ },
+ {
+  "id": 749,
+  "count": 1,
+  "name": "",
+  "mc": "minecraft:green_wool"
+ }
+]
